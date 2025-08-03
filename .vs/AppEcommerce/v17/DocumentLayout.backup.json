@@ -1,0 +1,725 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\modelos\\ventadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\modelos\\ventadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\clienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\clienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\modelos\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\modelos\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\dtos\\ventadetalledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\dtos\\ventadetalledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\dtos\\ventarequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\dtos\\ventarequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\appecommerce\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|solutionrelative:appecommerce\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\appecommerce\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|solutionrelative:appecommerce\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\stocktiendarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\stocktiendarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\istocktiendarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\istocktiendarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\ventaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\ventaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\iventaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\iventaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\iventarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\iventarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\ventarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\ventarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\tiendarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\tiendarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\tiendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\tiendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\appecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|solutionrelative:appecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\dtos\\ventacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\dtos\\ventacreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\appecommerce\\controllers\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|solutionrelative:appecommerce\\controllers\\tiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\appecommerce\\controllers\\stocktiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|solutionrelative:appecommerce\\controllers\\stocktiendacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\appecommerce\\controllers\\articulocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|solutionrelative:appecommerce\\controllers\\articulocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\stocktiendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\stocktiendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\istocktiendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\istocktiendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\modelos\\stocktienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\modelos\\stocktienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\modelos\\articulotienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\modelos\\articulotienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\modelos\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\modelos\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\modelos\\tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\modelos\\tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\articulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\articulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\iarticulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\iarticulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\iarticuloservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\iarticuloservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\articuloservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\articuloservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\itiendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\itiendaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\modelos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\modelos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\dtos\\clientelogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\dtos\\clientelogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\entitys\\dtos\\clienteregistrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD216086-E26E-49ED-9D77-3E2FCF342152}|Entitys\\Entitys.csproj|solutionrelative:entitys\\dtos\\clienteregistrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\itiendarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\itiendarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\appecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{766C8407-B541-4A49-8253-98511DDFD701}|AppEcommerce\\AppEcommerce.csproj|solutionrelative:appecommerce\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\iclienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\iclienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\business\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20765F24-E010-4D6A-9137-D12EF3A8AC13}|Business\\Business.csproj|solutionrelative:business\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|c:\\users\\adrie\\source\\repos\\appecommerce\\data\\repositories\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8A38DF53-076E-448C-853D-9D4E72307EC6}|Data\\Data.csproj|solutionrelative:data\\repositories\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VentaDetalleDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\VentaDetalleDTO.cs",
+              "RelativeDocumentMoniker": "Entitys\\DTOs\\VentaDetalleDTO.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\VentaDetalleDTO.cs",
+              "RelativeToolTip": "Entitys\\DTOs\\VentaDetalleDTO.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:53:51.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VentaRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\VentaRequestDTO.cs",
+              "RelativeDocumentMoniker": "Entitys\\DTOs\\VentaRequestDTO.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\VentaRequestDTO.cs",
+              "RelativeToolTip": "Entitys\\DTOs\\VentaRequestDTO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAjwAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:53:26.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VentaDetalle.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\VentaDetalle.cs",
+              "RelativeDocumentMoniker": "Entitys\\Modelos\\VentaDetalle.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\VentaDetalle.cs",
+              "RelativeToolTip": "Entitys\\Modelos\\VentaDetalle.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:50:20.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VentaController.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\VentaController.cs",
+              "RelativeDocumentMoniker": "AppEcommerce\\Controllers\\VentaController.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\VentaController.cs",
+              "RelativeToolTip": "AppEcommerce\\Controllers\\VentaController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwBkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:41:37.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VentaCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\VentaCreateDTO.cs",
+              "RelativeDocumentMoniker": "Entitys\\DTOs\\VentaCreateDTO.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\VentaCreateDTO.cs",
+              "RelativeToolTip": "Entitys\\DTOs\\VentaCreateDTO.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:41:03.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VentaService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\VentaService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\VentaService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\VentaService.cs",
+              "RelativeToolTip": "Business\\Services\\VentaService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwB8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:40:40.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IVentaService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IVentaService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\IVentaService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IVentaService.cs",
+              "RelativeToolTip": "Business\\Services\\IVentaService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAjwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:40:05.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VentaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\VentaRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\VentaRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\VentaRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\VentaRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:39:48.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IVentaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\IVentaRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\IVentaRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\IVentaRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\IVentaRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:39:09.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\Venta.cs",
+              "RelativeDocumentMoniker": "Entitys\\Modelos\\Venta.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\Venta.cs",
+              "RelativeToolTip": "Entitys\\Modelos\\Venta.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T21:38:41.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ArticuloTienda.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\ArticuloTienda.cs",
+              "RelativeDocumentMoniker": "Entitys\\Modelos\\ArticuloTienda.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\ArticuloTienda.cs",
+              "RelativeToolTip": "Entitys\\Modelos\\ArticuloTienda.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T17:18:36.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StockTiendaController.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\StockTiendaController.cs",
+              "RelativeDocumentMoniker": "AppEcommerce\\Controllers\\StockTiendaController.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\StockTiendaController.cs",
+              "RelativeToolTip": "AppEcommerce\\Controllers\\StockTiendaController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAQwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:54:23.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IStockTiendaService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IStockTiendaService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\IStockTiendaService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IStockTiendaService.cs",
+              "RelativeToolTip": "Business\\Services\\IStockTiendaService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:52:15.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StockTiendaService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\StockTiendaService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\StockTiendaService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\StockTiendaService.cs",
+              "RelativeToolTip": "Business\\Services\\StockTiendaService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvx4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:51:33.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IStockTiendaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\IStockTiendaRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\IStockTiendaRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\IStockTiendaRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\IStockTiendaRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:50:50.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockTiendaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\StockTiendaRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\StockTiendaRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\StockTiendaRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\StockTiendaRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:50:04.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StockTienda.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\StockTienda.cs",
+              "RelativeDocumentMoniker": "Entitys\\Modelos\\StockTienda.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\StockTienda.cs",
+              "RelativeToolTip": "Entitys\\Modelos\\StockTienda.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA1wCEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:49:35.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ArticuloController.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\ArticuloController.cs",
+              "RelativeDocumentMoniker": "AppEcommerce\\Controllers\\ArticuloController.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\ArticuloController.cs",
+              "RelativeToolTip": "AppEcommerce\\Controllers\\ArticuloController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:56:19.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ArticuloService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\ArticuloService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\ArticuloService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\ArticuloService.cs",
+              "RelativeToolTip": "Business\\Services\\ArticuloService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwCEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:55:52.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IArticuloService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IArticuloService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\IArticuloService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IArticuloService.cs",
+              "RelativeToolTip": "Business\\Services\\IArticuloService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:55:32.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ArticuloRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\ArticuloRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\ArticuloRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\ArticuloRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\ArticuloRepository.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:55:10.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IArticuloRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\IArticuloRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\IArticuloRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\IArticuloRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\IArticuloRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:54:47.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Articulo.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\Articulo.cs",
+              "RelativeDocumentMoniker": "Entitys\\Modelos\\Articulo.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\Articulo.cs",
+              "RelativeToolTip": "Entitys\\Modelos\\Articulo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:53:36.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ClienteLoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\ClienteLoginDTO.cs",
+              "RelativeDocumentMoniker": "Entitys\\DTOs\\ClienteLoginDTO.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\ClienteLoginDTO.cs",
+              "RelativeToolTip": "Entitys\\DTOs\\ClienteLoginDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAMwAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:33:13.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ClienteRegistroDTO.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\ClienteRegistroDTO.cs",
+              "RelativeDocumentMoniker": "Entitys\\DTOs\\ClienteRegistroDTO.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\DTOs\\ClienteRegistroDTO.cs",
+              "RelativeToolTip": "Entitys\\DTOs\\ClienteRegistroDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T07:33:35.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TiendaService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\TiendaService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\TiendaService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\TiendaService.cs",
+              "RelativeToolTip": "Business\\Services\\TiendaService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T06:32:58.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ITiendaService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\ITiendaService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\ITiendaService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\ITiendaService.cs",
+              "RelativeToolTip": "Business\\Services\\ITiendaService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T06:32:41.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TiendaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\TiendaRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\TiendaRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\TiendaRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\TiendaRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T06:30:44.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ITiendaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\ITiendaRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\ITiendaRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\ITiendaRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\ITiendaRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T06:30:05.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Tienda.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\Tienda.cs",
+              "RelativeDocumentMoniker": "Entitys\\Modelos\\Tienda.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\Tienda.cs",
+              "RelativeToolTip": "Entitys\\Modelos\\Tienda.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAWwAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T06:29:49.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\appsettings.json",
+              "RelativeDocumentMoniker": "AppEcommerce\\appsettings.json",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\appsettings.json",
+              "RelativeToolTip": "AppEcommerce\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-02T07:37:29.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Business\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:33:30.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\Cliente.cs",
+              "RelativeDocumentMoniker": "Entitys\\Modelos\\Cliente.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Entitys\\Modelos\\Cliente.cs",
+              "RelativeToolTip": "Entitys\\Modelos\\Cliente.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:27:33.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:24:31.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\ClienteRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\ClienteRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\ClienteRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\ClienteRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:20:25.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\AuthService.cs",
+              "RelativeToolTip": "Business\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:19:33.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\ClienteService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\ClienteService.cs",
+              "RelativeToolTip": "Business\\Services\\ClienteService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:19:03.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IClienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\IClienteRepository.cs",
+              "RelativeDocumentMoniker": "Data\\Repositories\\IClienteRepository.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Data\\Repositories\\IClienteRepository.cs",
+              "RelativeToolTip": "Data\\Repositories\\IClienteRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAArwAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:18:46.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IClienteService.cs",
+              "RelativeDocumentMoniker": "Business\\Services\\IClienteService.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\Business\\Services\\IClienteService.cs",
+              "RelativeToolTip": "Business\\Services\\IClienteService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAArwAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:17:16.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TiendaController.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\TiendaController.cs",
+              "RelativeDocumentMoniker": "AppEcommerce\\Controllers\\TiendaController.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\TiendaController.cs",
+              "RelativeToolTip": "AppEcommerce\\Controllers\\TiendaController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:14:50.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "AppEcommerce\\Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "AppEcommerce\\Controllers\\ClienteController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAYwDUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:14:32.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Program.cs",
+              "RelativeDocumentMoniker": "AppEcommerce\\Program.cs",
+              "ToolTip": "C:\\Users\\adrie\\source\\repos\\AppEcommerce\\AppEcommerce\\Program.cs",
+              "RelativeToolTip": "AppEcommerce\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T07:14:26.155Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

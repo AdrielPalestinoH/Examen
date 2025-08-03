@@ -1,0 +1,17 @@
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\Business.csproj.AssemblyReference.cache
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\Business.AssemblyInfoInputs.cache
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\Business.AssemblyInfo.cs
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\Business.csproj.CoreCompileInputs.cache
+C:\Users\adrie\source\repos\AppEcommerce\Business\bin\Debug\net8.0\Business.deps.json
+C:\Users\adrie\source\repos\AppEcommerce\Business\bin\Debug\net8.0\Business.dll
+C:\Users\adrie\source\repos\AppEcommerce\Business\bin\Debug\net8.0\Business.pdb
+C:\Users\adrie\source\repos\AppEcommerce\Business\bin\Debug\net8.0\Data.dll
+C:\Users\adrie\source\repos\AppEcommerce\Business\bin\Debug\net8.0\Entitys.dll
+C:\Users\adrie\source\repos\AppEcommerce\Business\bin\Debug\net8.0\Data.pdb
+C:\Users\adrie\source\repos\AppEcommerce\Business\bin\Debug\net8.0\Entitys.pdb
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\Business.csproj.Up2Date
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\Business.dll
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\refint\Business.dll
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\Business.pdb
+C:\Users\adrie\source\repos\AppEcommerce\Business\obj\Debug\net8.0\ref\Business.dll

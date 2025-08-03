@@ -1,0 +1,11 @@
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\bin\Debug\net8.0\Entitys.deps.json
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\bin\Debug\net8.0\Entitys.dll
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\bin\Debug\net8.0\Entitys.pdb
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\obj\Debug\net8.0\Entitys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\obj\Debug\net8.0\Entitys.AssemblyInfoInputs.cache
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\obj\Debug\net8.0\Entitys.AssemblyInfo.cs
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\obj\Debug\net8.0\Entitys.csproj.CoreCompileInputs.cache
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\obj\Debug\net8.0\Entitys.dll
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\obj\Debug\net8.0\refint\Entitys.dll
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\obj\Debug\net8.0\Entitys.pdb
+C:\Users\adrie\source\repos\AppEcommerce\Entitys\obj\Debug\net8.0\ref\Entitys.dll
